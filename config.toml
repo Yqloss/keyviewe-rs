@@ -1,0 +1,29 @@
+device = "/dev/input/by-id/usb-BY_Tech_USB_Keyboard-event-kbd"
+size = [640, 480]
+debug = true
+
+[[widgets]]
+type = "rectangle"
+pos = [100, 100]
+size = [100, 100]
+fill_color = [0, 0, 0, 100]
+condition = [true, 30]
+
+[[widgets]]
+type = "text"
+pos = [100, 100]
+size = [100, 100]
+text = "Hello, Keyviewer!"
+color = [255, 255, 255, 255]
+condition = [true, 30]
+
+[[widgets]]
+type = "rain"
+pos = [0, 0]
+size = [640, 480]
+speed = 100.0
+fill_color = [0, 0, 0, 100]
+border_color = [255, 255, 255, 100]
+radius = 5.0
+border_width = 2.0
+key = 30
